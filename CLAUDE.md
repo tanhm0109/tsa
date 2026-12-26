@@ -15,8 +15,24 @@ Bắt đầu phiên nào cũng đọc `wiki/index.md`, 5 mục cuối của `wik
 ## Quy ước viết
 
 - Viết tiếng Việt, câu ngắn, xưng hô trung tính. Người đọc chính là Jo, nên giải thích lý do của từng bước chứ không chỉ nêu kết quả.
-- Tên file: chữ thường, không dấu, nối bằng gạch ngang, duy nhất trong toàn wiki. Liên kết bằng `[[ten-file]]`. Không dùng dạng `[[a|b]]` trong bảng vì vỡ bảng.
-- Công thức viết bằng LaTeX (`$...$`). Lời giải đặt trong khối gập `> [!success]- Lời giải` để Jo tự làm trước khi mở.
+- Tên file: chữ thường, không dấu, nối bằng gạch ngang, duy nhất trong toàn wiki. Liên kết bằng Markdown chuẩn với đường dẫn tương đối, chữ hiển thị là tên trang: `[Hàm số và đạo hàm](../toan/toan-ham-so.md)`. Không dùng `[[ten-file]]` vì GitHub không bấm được.
+- Công thức viết bằng LaTeX (`$...$`). Lời giải và đáp án đặt trong khối bấm để mở, để Jo tự làm trước:
+
+```html
+<details>
+<summary><b>Lời giải</b> (bấm để mở)</summary>
+
+Nội dung, có dòng trống ở trên và dưới.
+
+</details>
+```
+
+- **Gia đình chỉ xem wiki trên GitHub**, nên chỉ dùng cú pháp GitHub hiển thị được:
+  - Khung lưu ý: `> [!WARNING]`, `> [!NOTE]`, `> [!TIP]` hoặc `> [!IMPORTANT]` đứng một mình một dòng, tiêu đề in đậm ở dòng dưới. Không dùng `[!success]`, `[!example]`.
+  - Trong bảng, viết giá trị tuyệt đối là `\lvert x\rvert`, không dùng `|x|`.
+  - Dấu `$` mở công thức phải đứng sau khoảng trắng hoặc dấu mở ngoặc, dấu `$` đóng không dính liền chữ hay gạch ngang.
+  - Trong công thức không dùng `\{`, `\}`, `\,`, `\%` vì GitHub nuốt dấu gạch chéo. Dùng `\lbrace`, `\rbrace`, `\thinspace`, và viết phần trăm thành số thập phân.
+  - Mỗi ý muốn xuống dòng phải cách nhau một dòng trống.
 - Mỗi trang mở đầu bằng frontmatter:
 
 ```yaml
@@ -77,7 +93,7 @@ Mặc định gợi ý theo bậc, không đưa ngay lời giải: (1) hỏi Jo 
 Đọc `index` trước, mở trang liên quan, trả lời kèm liên kết. Câu trả lời có giá trị lâu dài thì đề nghị lưu thành trang wiki.
 
 ### Kiểm tra định kỳ ("lint")
-Rà lần lượt: liên kết `[[...]]` hỏng, trang không có trang nào trỏ tới, trang chưa có trong index, đường dẫn `raw/...` sai, thông tin kỳ thi đã cũ, mâu thuẫn mới, dạng bài nhắc tới nhiều mà chưa có trang, mảng kiến thức còn trống nguồn.
+Rà lần lượt: liên kết giữa các trang bị hỏng, còn sót dạng `[[...]]`, trang không có trang nào trỏ tới, trang chưa có trong index, đường dẫn `raw/...` sai, thông tin kỳ thi đã cũ, mâu thuẫn mới, dạng bài nhắc tới nhiều mà chưa có trang, mảng kiến thức còn trống nguồn.
 
 ## Nhật ký
 

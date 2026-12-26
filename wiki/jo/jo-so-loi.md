@@ -14,11 +14,11 @@ Mỗi câu sai ghi một dòng, kèm **một** nguyên nhân chính. Mục đíc
 | Mã | Dấu hiệu | Cách sửa |
 |---|---|---|
 | thiếu kiến thức | Xem lời giải mới biết công thức | Học lại trang dạng bài, làm 5 câu cùng dạng |
-| sai hướng | Biết kiến thức nhưng chọn cách không ra | Ghi lại dấu hiệu nhận dạng, xem [[tu-duy-giai]] |
+| sai hướng | Biết kiến thức nhưng chọn cách không ra | Ghi lại dấu hiệu nhận dạng, xem [Tư duy giải bài TSA](../tu-duy/tu-duy-giai.md) |
 | tính nhầm | Hướng đúng, sai số | Viết nháp theo cột, thay số kiểm tra lại |
 | đọc sót | Bỏ qua một từ hoặc một điều kiện | Gạch chân điều kiện và câu hỏi trước khi giải |
-| sa bẫy | Chọn đúng phương án nhiễu | Thêm vào [[bay-thuong-gap]] nếu là bẫy mới |
-| hết giờ | Không kịp làm hoặc làm vội | Tập bỏ qua sau 2 phút, xem [[chien-thuat-phong-thi]] |
+| sa bẫy | Chọn đúng phương án nhiễu | Thêm vào [Bẫy thường gặp](../tu-duy/bay-thuong-gap.md) nếu là bẫy mới |
+| hết giờ | Không kịp làm hoặc làm vội | Tập bỏ qua sau 2 phút, xem [Chiến thuật phòng thi](../on-luyen/chien-thuat-phong-thi.md) |
 
 ## Danh sách lỗi
 
@@ -31,4 +31,4 @@ Làm lại đúng cả ba lần thì gạch dòng đó. Sai lần nào thì tín
 
 *Mỗi tuần chọn một lỗi, chốt ở buổi nhìn lại cuối tuần.*
 
-Liên quan: [[jo-ket-qua]], [[jo-ho-so]], [[lo-trinh]].
+Liên quan: [Kết quả các lần làm đề](jo-ket-qua.md), [Hồ sơ ôn thi của Jo](jo-ho-so.md), [Lộ trình ôn thi](../on-luyen/lo-trinh.md).

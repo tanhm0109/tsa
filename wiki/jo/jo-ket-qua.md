@@ -7,12 +7,12 @@ sources: []
 
 # Kết quả các lần làm đề
 
-Mỗi lần làm đề là một dòng. Chưa có lần nào. Đề đầu tiên nên là đề tổng hợp, ngày 27/12 theo [[lo-trinh]].
+Mỗi lần làm đề là một dòng. Chưa có lần nào. Đề đầu tiên nên là đề tổng hợp, ngày 27/12 theo [Lộ trình ôn thi](../on-luyen/lo-trinh.md).
 
 | Ngày | Đề | Toán | Đọc hiểu | Khoa học | Thời gian | Câu bỏ trống | Ghi chú |
 |---|---|---|---|---|---|---|---|
 
-Cách ghi: số câu đúng trên số câu hợp lệ, ví dụ 28/39. Bỏ câu nghi lỗi đề khỏi mẫu số. Với T17–T20, ghi thêm số câu đúng trong nhóm chưa gặp vào cột Ghi chú. Đáp án ở [[dap-an-tong-hop]] và [[dap-an-bedu]].
+Cách ghi: số câu đúng trên số câu hợp lệ, ví dụ 28/39. Bỏ câu nghi lỗi đề khỏi mẫu số. Với T17–T20, ghi thêm số câu đúng trong nhóm chưa gặp vào cột Ghi chú. Đáp án ở [Đáp án đề tổng hợp](../dap-an/dap-an-tong-hop.md) và [Đáp án 4 đề Bedu](../dap-an/dap-an-bedu.md).
 
 ## Số câu đúng theo mảng Toán
 
@@ -20,14 +20,14 @@ Cộng dồn qua các đề, để thấy mảng nào yếu thật chứ không 
 
 | Mảng | Đúng / đã làm | Trang ôn |
 |---|---|---|
-| Hàm số | 0/0 | [[toan-ham-so]] |
-| Tích phân | 0/0 | [[toan-tich-phan]] |
-| Oxyz | 0/0 | [[toan-oxyz]] |
-| Tổ hợp – xác suất | 0/0 | [[toan-to-hop-xac-suat]] |
-| Mũ – logarit | 0/0 | [[toan-mu-logarit]] |
-| Hình không gian | 0/0 | [[toan-hinh-khong-gian]] |
-| Dãy số – giới hạn | 0/0 | [[toan-day-so-gioi-han]] |
-| Số học – suy luận | 0/0 | [[toan-so-hoc-suy-luan]] |
-| Lượng giác | 0/0 | [[toan-luong-giac]] |
+| Hàm số | 0/0 | [Hàm số và đạo hàm](../toan/toan-ham-so.md) |
+| Tích phân | 0/0 | [Nguyên hàm và tích phân](../toan/toan-tich-phan.md) |
+| Oxyz | 0/0 | [Hình học toạ độ Oxyz](../toan/toan-oxyz.md) |
+| Tổ hợp – xác suất | 0/0 | [Tổ hợp, xác suất, thống kê](../toan/toan-to-hop-xac-suat.md) |
+| Mũ – logarit | 0/0 | [Mũ, lũy thừa, logarit](../toan/toan-mu-logarit.md) |
+| Hình không gian | 0/0 | [Hình không gian và khối tròn xoay](../toan/toan-hinh-khong-gian.md) |
+| Dãy số – giới hạn | 0/0 | [Dãy số, cấp số, giới hạn](../toan/toan-day-so-gioi-han.md) |
+| Số học – suy luận | 0/0 | [Số học và suy luận logic](../toan/toan-so-hoc-suy-luan.md) |
+| Lượng giác | 0/0 | [Lượng giác](../toan/toan-luong-giac.md) |
 
-Số câu đúng không quy đổi thẳng ra điểm TSA. Lý do ở [[cham-diem-irt]].
+Số câu đúng không quy đổi thẳng ra điểm TSA. Lý do ở [Cách chấm điểm và hệ quả khi làm bài](../ky-thi/cham-diem-irt.md).

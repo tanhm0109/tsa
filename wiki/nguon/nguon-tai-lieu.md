@@ -16,11 +16,11 @@ Mức đọc: **đủ** là đã đọc và xem ảnh toàn bộ, **một phần
 
 | File trong `raw/TSA/` | Mã | Nội dung | Đáp án | Mức đọc |
 |---|---|---|---|---|
-| Đề TSA 17.pdf | T17 | 40 câu Toán | [[dap-an-bedu]] | đủ |
-| Đề TSA 18.pdf | T18 | 40 câu Toán | [[dap-an-bedu]] | đủ |
-| Đề TSA 19.pdf | T19 | 40 câu Toán | [[dap-an-bedu]] | đủ |
-| TSA20.pdf | T20 | 40 câu Toán | [[dap-an-bedu]] | đủ |
-| TSA. ĐỀ LUYỆN TỔNG HỢP FULL.pdf | TH | 100 câu, đủ ba phần | [[dap-an-tong-hop]] | đủ |
+| Đề TSA 17.pdf | T17 | 40 câu Toán | [Đáp án 4 đề Bedu](../dap-an/dap-an-bedu.md) | đủ |
+| Đề TSA 18.pdf | T18 | 40 câu Toán | [Đáp án 4 đề Bedu](../dap-an/dap-an-bedu.md) | đủ |
+| Đề TSA 19.pdf | T19 | 40 câu Toán | [Đáp án 4 đề Bedu](../dap-an/dap-an-bedu.md) | đủ |
+| TSA20.pdf | T20 | 40 câu Toán | [Đáp án 4 đề Bedu](../dap-an/dap-an-bedu.md) | đủ |
+| TSA. ĐỀ LUYỆN TỔNG HỢP FULL.pdf | TH | 100 câu, đủ ba phần | [Đáp án đề tổng hợp](../dap-an/dap-an-tong-hop.md) | đủ |
 
 ## Ngân hàng câu hỏi và sách
 
@@ -34,20 +34,20 @@ Mức đọc: **đủ** là đã đọc và xem ảnh toàn bộ, **một phần
 
 | File | Trang wiki liên quan | Mức đọc |
 |---|---|---|
-| Chủ đề 1 - Lượng giác phần 1.pdf | [[toan-luong-giac]] | một phần |
-| Chuyên đề 1 - Phương trình lượng giác.pdf | [[toan-luong-giac]] | một phần |
-| Hàm số lượng giác.pdf | [[toan-luong-giac]] | một phần |
-| Chuyên đề 2 - THXS phần 1.pdf, phần 2.pdf | [[toan-to-hop-xac-suat]] | một phần |
-| Chuyên đề 2 - Min Max cơ bản.pdf | [[toan-oxyz]] | một phần |
-| Chuyên đề 3 - Đường gấp khúc.pdf | [[toan-oxyz]] | một phần |
-| Chuyên đề 4 - Oxyz - Min Max Khối Cầu 2.pdf | [[toan-oxyz]] | một phần |
-| Chuyên đề 3 - Lý thuyết trụ nón cầu.pdf | [[toan-hinh-khong-gian]] | một phần |
-| Chuyên đề 4 - Thể tích đa diện.pdf | [[toan-hinh-khong-gian]] | một phần |
-| Chuyên đề 5 - Logarit.pdf, Logarit 2.pdf | [[toan-mu-logarit]] | một phần |
-| Chuyên Đề 6 - Giới Hạn Hàm Số.pdf | [[toan-day-so-gioi-han]] | một phần |
-| Chuyên đề 7 - Dãy số, CSC, CSN.pdf | [[toan-day-so-gioi-han]] | một phần |
-| Chuyên đề 8 - Số học 1.pdf | [[toan-so-hoc-suy-luan]] | một phần |
-| Chuyên đề 9 - Tích Phân 1.pdf | [[toan-tich-phan]] | một phần |
+| Chủ đề 1 - Lượng giác phần 1.pdf | [Lượng giác](../toan/toan-luong-giac.md) | một phần |
+| Chuyên đề 1 - Phương trình lượng giác.pdf | [Lượng giác](../toan/toan-luong-giac.md) | một phần |
+| Hàm số lượng giác.pdf | [Lượng giác](../toan/toan-luong-giac.md) | một phần |
+| Chuyên đề 2 - THXS phần 1.pdf, phần 2.pdf | [Tổ hợp, xác suất, thống kê](../toan/toan-to-hop-xac-suat.md) | một phần |
+| Chuyên đề 2 - Min Max cơ bản.pdf | [Hình học toạ độ Oxyz](../toan/toan-oxyz.md) | một phần |
+| Chuyên đề 3 - Đường gấp khúc.pdf | [Hình học toạ độ Oxyz](../toan/toan-oxyz.md) | một phần |
+| Chuyên đề 4 - Oxyz - Min Max Khối Cầu 2.pdf | [Hình học toạ độ Oxyz](../toan/toan-oxyz.md) | một phần |
+| Chuyên đề 3 - Lý thuyết trụ nón cầu.pdf | [Hình không gian và khối tròn xoay](../toan/toan-hinh-khong-gian.md) | một phần |
+| Chuyên đề 4 - Thể tích đa diện.pdf | [Hình không gian và khối tròn xoay](../toan/toan-hinh-khong-gian.md) | một phần |
+| Chuyên đề 5 - Logarit.pdf, Logarit 2.pdf | [Mũ, lũy thừa, logarit](../toan/toan-mu-logarit.md) | một phần |
+| Chuyên Đề 6 - Giới Hạn Hàm Số.pdf | [Dãy số, cấp số, giới hạn](../toan/toan-day-so-gioi-han.md) | một phần |
+| Chuyên đề 7 - Dãy số, CSC, CSN.pdf | [Dãy số, cấp số, giới hạn](../toan/toan-day-so-gioi-han.md) | một phần |
+| Chuyên đề 8 - Số học 1.pdf | [Số học và suy luận logic](../toan/toan-so-hoc-suy-luan.md) | một phần |
+| Chuyên đề 9 - Tích Phân 1.pdf | [Nguyên hàm và tích phân](../toan/toan-tich-phan.md) | một phần |
 
 ## Bài tự luyện (BTRL, không có lời giải)
 
@@ -78,10 +78,10 @@ Xếp theo mức cần thiết.
 | 1 | Cẩm nang thi Đánh giá tư duy của trường, kèm mã thi thử | Nguồn duy nhất sát đề thật. Đề án 2025 ghi sách có 2 mã thi thử trên hệ thống của trường |
 | 1 | 3–5 đề Khoa học trước 5/1, thêm sau | Phần này chiếm 40 câu, bộ tài liệu mới có 1 đề |
 | 1 | 5–10 bài đọc hiểu | Mới có 2 bài đọc |
-| 1 | 1 đề đầy đủ 100 câu, **trước 5/1** | Ngày 9/1 trong [[lo-trinh]] cần |
+| 1 | 1 đề đầy đủ 100 câu, **trước 5/1** | Ngày 9/1 trong [Lộ trình ôn thi](../on-luyen/lo-trinh.md) cần |
 | 2 | 3–5 đề đầy đủ nữa | Nếu Jo thi tiếp đợt 2 |
 | 2 | Đáp án gốc của 4 đề Bedu và đề tổng hợp | Để đối chiếu với đáp án Claude giải |
 | 3 | Bài tập thống kê ghép nhóm, xác suất có điều kiện | Bốn đề Bedu gần như không có |
 | 3 | Đáp án sách Bổ trợ tư duy | Sách không kèm đáp án |
 
-Văn bản của trường: [[nguon-chinh-thuc]].
+Văn bản của trường: [Văn bản chính thức và báo chí](nguon-chinh-thuc.md).

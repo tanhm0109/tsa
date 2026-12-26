@@ -18,7 +18,9 @@ sources:
 
 Năm 2026, điểm chuẩn TSA vào Bách khoa trải từ khoảng 45 đến 82. Điểm trung bình toàn kỳ thi là 54,96 và chỉ 13 thí sinh đạt trên 90 (báo Tiền Phong, 12/2026).
 
-> [!warning] Cần đối chiếu
+> [!WARNING]
+> **Cần đối chiếu**
+>
 > Các bảng dưới lấy từ trang tổng hợp, không phải trang của trường. Trước khi quyết định nguyện vọng, đối chiếu tại `ts.hust.edu.vn`.
 
 ## Ba ngành Jo nhắm
@@ -114,6 +116,6 @@ Theo báo Giáo dục Việt Nam và An ninh Thủ đô (1/12/2026), dự kiến
 
 ## Theo dõi mục tiêu
 
-Ghi kết quả từng đề vào [[jo-ket-qua]]. Số câu đúng không quy thẳng ra điểm TSA, nên chỉ điểm thi thật hoặc thi thử trên hệ thống của trường mới so được với mốc 77.
+Ghi kết quả từng đề vào [Kết quả các lần làm đề](../jo/jo-ket-qua.md). Số câu đúng không quy thẳng ra điểm TSA, nên chỉ điểm thi thật hoặc thi thử trên hệ thống của trường mới so được với mốc 77.
 
-Xem tiếp: [[ky-thi-tsa]], [[lo-trinh]], [[jo-ho-so]].
+Xem tiếp: [Kỳ thi TSA là gì](ky-thi-tsa.md), [Lộ trình ôn thi](../on-luyen/lo-trinh.md), [Hồ sơ ôn thi của Jo](../jo/jo-ho-so.md).

@@ -24,27 +24,42 @@ Mỗi đề Bedu chỉ có khoảng 1 câu, thường hỏi giá trị lớn nh�
 
 ## Dạng 1: giá trị lớn nhất, chu kỳ
 
-> [!example] T17.18
+> **Ví dụ T17.18**
+>
 > $f(x)=6\sin x\cos x+4\cos2x+1$. Tìm giá trị lớn nhất và $\frac T\pi$ với $T$ là chu kỳ.
 
-> [!success]- Lời giải
-> $f(x)=3\sin2x+4\cos2x+1\le5+1=6$. Chu kỳ $T=\frac{2\pi}2=\pi$. **Đáp án: 6 và 1.**
+<details>
+<summary><b>Lời giải</b> (bấm để mở)</summary>
+
+$f(x)=3\sin2x+4\cos2x+1\le5+1=6$. Chu kỳ $T=\frac{2\pi}2=\pi$. **Đáp án: 6 và 1.**
+
+</details>
 
 ## Dạng 2: đếm nghiệm trên khoảng
 
 **Cách làm:** đếm số nghiệm trong một chu kỳ, nhân với số chu kỳ, rồi kiểm tra riêng các đầu mút.
 
-> [!example] T18.18
+> **Ví dụ T18.18**
+>
 > $f(x)=6\sin x+8\cos x$. Tìm giá trị lớn nhất và số nghiệm của $f(x)=10$ trên $(-2\pi;4\pi)$.
 
-> [!success]- Lời giải
-> Lớn nhất là $\sqrt{36+64}=$ **10**. Vậy $f(x)=10$ xảy ra đúng một lần mỗi chu kỳ. Khoảng dài $6\pi$ gồm 3 chu kỳ, nghiệm không rơi vào đầu mút vì $f(0)=8$. **3 nghiệm.**
+<details>
+<summary><b>Lời giải</b> (bấm để mở)</summary>
 
-> [!example] T20.15
+Lớn nhất là $\sqrt{36+64}=$ **10**. Vậy $f(x)=10$ xảy ra đúng một lần mỗi chu kỳ. Khoảng dài $6\pi$ gồm 3 chu kỳ, nghiệm không rơi vào đầu mút vì $f(0)=8$. **3 nghiệm.**
+
+</details>
+
+> **Ví dụ T20.15**
+>
 > Số nghiệm của $\sin2x-\cos x=0$ trên $(0;2\pi)$.
 
-> [!success]- Lời giải
-> $\cos x(2\sin x-1)=0$. $\cos x=0$: $\frac\pi2,\frac{3\pi}2$. $\sin x=\frac12$: $\frac\pi6,\frac{5\pi}6$. **4 nghiệm.** Chia hai vế cho $\cos x$ sẽ mất 2 nghiệm.
+<details>
+<summary><b>Lời giải</b> (bấm để mở)</summary>
+
+$\cos x(2\sin x-1)=0$. $\cos x=0$: $\frac\pi2,\frac{3\pi}2$. $\sin x=\frac12$: $\frac\pi6,\frac{5\pi}6$. **4 nghiệm.** Chia hai vế cho $\cos x$ sẽ mất 2 nghiệm.
+
+</details>
 
 ## Dạng 3: có tham số
 
@@ -56,7 +71,7 @@ $f(x)\le A\le g(x)$ thì $f=g$ khi cả hai cùng bằng $A$. Ví dụ trong chu
 
 ## Ứng dụng thực tế
 
-Thủy triều, guồng nước, giá theo mùa có dạng $A+B\sin(\omega t+\varphi)$. Nếu có thêm số hạng tuyến tính $kt$ thì phải so sánh giá trị ở đầu mút: xem T19.18 trong [[bay-thuong-gap]].
+Thủy triều, guồng nước, giá theo mùa có dạng $A+B\sin(\omega t+\varphi)$. Nếu có thêm số hạng tuyến tính $kt$ thì phải so sánh giá trị ở đầu mút: xem T19.18 trong [Bẫy thường gặp](../tu-duy/bay-thuong-gap.md).
 
 ## Bẫy
 
@@ -67,4 +82,4 @@ Thủy triều, guồng nước, giá theo mùa có dạng $A+B\sin(\omega t+\va
 
 T17.18, T18.18, T19.18, T20.15. Tự luyện: `raw/TSA/Bài tập rèn luyện chuyên đề 1 - hệ thức lượng giác.pdf`.
 
-Liên quan: [[toan-ham-so]], [[toan-bai-toan-thuc-te]].
+Liên quan: [Hàm số và đạo hàm](toan-ham-so.md), [Bài toán thực tế](toan-bai-toan-thuc-te.md).

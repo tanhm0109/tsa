@@ -52,4 +52,4 @@ Thông tin kỳ thi thay đổi theo từng năm. Trang này ghi rõ mỗi đi�
 - [ ] Phần mềm thi có cho quay lại câu trước không
 - [ ] Số đợt tối đa mỗi thí sinh được thi trong năm 2027
 
-Các chỗ nguồn nói khác nhau: [[mau-thuan-nguon]]. Tóm tắt kỳ thi: [[ky-thi-tsa]].
+Các chỗ nguồn nói khác nhau: [Chỗ các nguồn nói khác nhau](mau-thuan-nguon.md). Tóm tắt kỳ thi: [Kỳ thi TSA là gì](../ky-thi/ky-thi-tsa.md).

@@ -24,11 +24,11 @@ Chiến thuật này cần phần mềm cho quay lại câu trước. Các trang
 
 ## Đọc hiểu: 20 câu, 30 phút
 
-Chia đều theo số bài đọc. Hết giờ của bài thứ nhất thì chuyển, kể cả còn 1–2 câu. Xem [[doc-hieu]].
+Chia đều theo số bài đọc. Hết giờ của bài thứ nhất thì chuyển, kể cả còn 1–2 câu. Xem [Tư duy Đọc hiểu](../doc-hieu/doc-hieu.md).
 
 ## Khoa học: 40 câu, 60 phút
 
-Khoảng 90 giây nhân với số câu của cụm. Bắt đầu bằng cụm thuộc môn mạnh nhất nếu phần mềm cho phép. Xem [[khoa-hoc]].
+Khoảng 90 giây nhân với số câu của cụm. Bắt đầu bằng cụm thuộc môn mạnh nhất nếu phần mềm cho phép. Xem [Tư duy Khoa học](../khoa-hoc/khoa-hoc.md).
 
 ## Theo dạng câu hỏi
 
@@ -48,7 +48,7 @@ Không có quy định trừ điểm câu sai trong đề án của trường, n
 
 - Kiểm tra căn cước, giấy báo, địa điểm, giờ thi. Đi thử đường nếu xa.
 - Thay pin máy tính cầm tay. Không dùng máy có thẻ nhớ hoặc chức năng soạn thảo.
-- Không làm đề mới trong ngày cuối. Đọc [[bay-thuong-gap]] một lượt, ngủ đủ.
+- Không làm đề mới trong ngày cuối. Đọc [Bẫy thường gặp](../tu-duy/bay-thuong-gap.md) một lượt, ngủ đủ.
 
 ## Trong phòng thi
 
@@ -58,4 +58,4 @@ Không có quy định trừ điểm câu sai trong đề án của trường, n
 - Không bấm phím thoát hay chuyển cửa sổ. Máy lỗi thì giơ tay báo ngay, bài đã làm được lưu lại.
 - Gặp 3 câu khó liên tiếp: dừng 10 giây, thở chậm, chuyển sang câu khác. Mọi thí sinh cùng đợt đều gặp mức khó tương đương.
 
-Liên quan: [[cham-diem-irt]], [[ky-thi-tsa]], [[lo-trinh]].
+Liên quan: [Cách chấm điểm và hệ quả khi làm bài](../ky-thi/cham-diem-irt.md), [Kỳ thi TSA là gì](../ky-thi/ky-thi-tsa.md), [Lộ trình ôn thi](lo-trinh.md).

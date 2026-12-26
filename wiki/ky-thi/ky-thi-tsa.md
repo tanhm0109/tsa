@@ -40,7 +40,9 @@ Trang Hocmai và trang bìa của đề tổng hợp (HSA Education) đều nêu
 4. Kéo thả
 5. Điền đáp án
 
-> [!warning] Luật quan trọng nhất
+> [!WARNING]
+> **Luật quan trọng nhất**
+>
 > Câu có nhiều ý phải đúng **tất cả** các ý mới được tính là đúng. Đúng 2 trên 3 ý vẫn là 0 điểm. (Đề án, mục 2.3.2)
 
 ## Lịch 2027
@@ -71,4 +73,4 @@ Phần này theo quy chế 2023 và lưu ý đợt 3 năm 2026. Cần đọc l�
 - Trong phần mềm thi có quay lại câu trước, hoặc phần trước, được không. Hocmai và VietJack mô tả có nút "Câu trước", "Câu tiếp" trong một phần, và không quay lại được phần đã nộp. Nhưng hai bài đó còn nhắc đến câu tự luận, có thể là giao diện cũ. Cách chắc nhất là làm bài thi thử trên hệ thống của trường.
 - Mỗi thí sinh được đăng ký tối đa mấy đợt trong năm 2027.
 
-Nguồn của từng thông tin: [[nguon-chinh-thuc]]. Xem tiếp: [[cham-diem-irt]], [[diem-chuan-muc-tieu]], [[phong-cach-ra-de]], [[chien-thuat-phong-thi]].
+Nguồn của từng thông tin: [Văn bản chính thức và báo chí](../nguon/nguon-chinh-thuc.md). Xem tiếp: [Cách chấm điểm và hệ quả khi làm bài](cham-diem-irt.md), [Điểm chuẩn 2026 và đặt mục tiêu](diem-chuan-muc-tieu.md), [Phong cách ra đề TSA](../tu-duy/phong-cach-ra-de.md), [Chiến thuật phòng thi](../on-luyen/chien-thuat-phong-thi.md).

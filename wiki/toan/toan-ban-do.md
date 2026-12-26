@@ -30,23 +30,25 @@ Năm mảng Hàm số, Tích phân, Oxyz, Tổ hợp – xác suất và Mũ –
 
 Claude phân loại thủ công theo kiến thức chính của mỗi câu. Một câu có thể thuộc hai mảng, nên coi số liệu là xấp xỉ.
 
-> [!warning] Khoảng trống của bộ đề này
+> [!WARNING]
+> **Khoảng trống của bộ đề này**
+>
 > Bốn đề Bedu không có câu nào về mẫu số liệu ghép nhóm và rất ít xác suất có điều kiện, dù cả hai có trong chương trình 2018. Đề tổng hợp có cả bảng tần số ghép nhóm (TH-T.30), và Q200.19 có Bayes. Vẫn phải ôn hai phần này.
 
 ## Các trang dạng bài
 
 | Ưu tiên | Trang | Vì sao |
 |---|---|---|
-| 1 | [[toan-ham-so]] | Nhiều câu nhất, nhiều bẫy điều kiện nhất |
-| 1 | [[toan-tich-phan]] | Nhiều câu dễ lấy điểm |
-| 1 | [[toan-oxyz]] | Công thức rõ ràng, tập là lên |
-| 1 | [[toan-to-hop-xac-suat]] | Dễ sai nếu không có phương pháp đếm |
-| 1 | [[toan-mu-logarit]] | Xuất hiện đều |
-| 2 | [[toan-hinh-khong-gian]] | Gồm đa diện và trụ, nón, cầu |
-| 2 | [[toan-day-so-gioi-han]] | Có quy trình cố định |
-| 2 | [[toan-so-hoc-suy-luan]] | Ít học ở lớp 12, là nét riêng của TSA |
-| 3 | [[toan-luong-giac]] | Ít câu, nhưng xen vào mảng khác |
-| 2 | [[toan-bai-toan-thuc-te]] | Kỹ năng dịch lời văn thành toán |
+| 1 | [Hàm số và đạo hàm](toan-ham-so.md) | Nhiều câu nhất, nhiều bẫy điều kiện nhất |
+| 1 | [Nguyên hàm và tích phân](toan-tich-phan.md) | Nhiều câu dễ lấy điểm |
+| 1 | [Hình học toạ độ Oxyz](toan-oxyz.md) | Công thức rõ ràng, tập là lên |
+| 1 | [Tổ hợp, xác suất, thống kê](toan-to-hop-xac-suat.md) | Dễ sai nếu không có phương pháp đếm |
+| 1 | [Mũ, lũy thừa, logarit](toan-mu-logarit.md) | Xuất hiện đều |
+| 2 | [Hình không gian và khối tròn xoay](toan-hinh-khong-gian.md) | Gồm đa diện và trụ, nón, cầu |
+| 2 | [Dãy số, cấp số, giới hạn](toan-day-so-gioi-han.md) | Có quy trình cố định |
+| 2 | [Số học và suy luận logic](toan-so-hoc-suy-luan.md) | Ít học ở lớp 12, là nét riêng của TSA |
+| 3 | [Lượng giác](toan-luong-giac.md) | Ít câu, nhưng xen vào mảng khác |
+| 2 | [Bài toán thực tế](toan-bai-toan-thuc-te.md) | Kỹ năng dịch lời văn thành toán |
 
 ## Thứ tự ôn gợi ý
 
@@ -54,4 +56,4 @@ Claude phân loại thủ công theo kiến thức chính của mỗi câu. Mộ
 2. Oxyz song song với hình không gian.
 3. Tổ hợp – xác suất và số học, mỗi tuần một buổi ngắn, trải đều.
 
-Lịch cụ thể ở [[lo-trinh]]. Bản đồ này sẽ chính xác hơn khi thêm đề thi thử chính thức của trường.
+Lịch cụ thể ở [Lộ trình ôn thi](../on-luyen/lo-trinh.md). Bản đồ này sẽ chính xác hơn khi thêm đề thi thử chính thức của trường.

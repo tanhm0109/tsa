@@ -25,7 +25,7 @@ Khi hai nguồn trái nhau, wiki dùng nguồn có độ tin cậy cao hơn và 
 | Chương trình IoT (ET-E9) thuộc loại nào | Trường, thông tin tuyển sinh 2026: tăng cường tiếng Nhật | Hocmai, danh mục 2027: CT tiên tiến | Chưa chốt, có thể trường đã đổi |
 | Khi nào có giấy báo dự thi | Tiền Phong: trước ngày thi 7 ngày | Hocmai: trong vòng 2 tuần trước ngày thi | Bắt đầu kiểm tra từ 2/1 |
 
-Ảnh hưởng đến cách làm bài: xem [[cham-diem-irt]] và [[chien-thuat-phong-thi]].
+Ảnh hưởng đến cách làm bài: xem [Cách chấm điểm và hệ quả khi làm bài](../ky-thi/cham-diem-irt.md) và [Chiến thuật phòng thi](../on-luyen/chien-thuat-phong-thi.md).
 
 ## Lỗi trong tài liệu luyện thi
 
@@ -34,9 +34,9 @@ Khi hai nguồn trái nhau, wiki dùng nguồn có độ tin cậy cao hơn và 
 | Q200.18 | Ghi "Chọn A" (80), nhưng đếm đúng là 81 |
 | Q200.13 | Lời giải viết $a+b+c+d=30$, đúng phải là 40. Kết quả cuối 0,14 vẫn đúng |
 | TH-Đ, bài đọc 2 | Số liệu năng suất và hàm lượng canxi không nhất quán giữa các đoạn. Trả lời theo đúng đoạn được hỏi |
-| TH-T.27, TH-K.7, TH-K.13, TH-K.26 | Lỗi in hoặc thiếu dữ liệu. Chi tiết trong [[dap-an-tong-hop]] |
-| T20.35, T20.38 | Nghi lỗi hình hoặc thiếu ô đáp án. Chi tiết trong [[dap-an-bedu]] |
+| TH-T.27, TH-K.7, TH-K.13, TH-K.26 | Lỗi in hoặc thiếu dữ liệu. Chi tiết trong [Đáp án đề tổng hợp](../dap-an/dap-an-tong-hop.md) |
+| T20.35, T20.38 | Nghi lỗi hình hoặc thiếu ô đáp án. Chi tiết trong [Đáp án 4 đề Bedu](../dap-an/dap-an-bedu.md) |
 
 Đề luyện có lỗi là chuyện thường. Gặp câu tính cẩn thận mà không có đáp án khớp: đánh dấu, bỏ qua, xem lại sau. Không mất 5 phút cho nó.
 
-Liên quan: [[nguon-tai-lieu]], [[nguon-chinh-thuc]].
+Liên quan: [Danh mục tài liệu đang có](nguon-tai-lieu.md), [Văn bản chính thức và báo chí](nguon-chinh-thuc.md).

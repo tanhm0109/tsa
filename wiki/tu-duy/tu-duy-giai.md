@@ -30,16 +30,18 @@ T20.33: $u_1=-2$, $u_{n+1}=-2-\dfrac{1}{u_n}$. Tính vài số hạng: $-2,\ -\d
 ### 2. Đặc biệt hoá
 Khi kết quả không phụ thuộc trường hợp cụ thể, chọn trường hợp dễ nhất: cạnh $a=1$, tam giác đều, hàm $f$ là hằng số.
 
-T18.12: $f$ chẵn, $\displaystyle\int_{-1}^{1}\frac{f(x)}{2^x+1}dx=2$. Chọn $f=c$. Vì $\dfrac{1}{2^x+1}+\dfrac{1}{2^{-x}+1}=1$ nên tích phân bằng $c$, suy ra $c=2$ và $\displaystyle\int_0^1 f\,dx=2$.
+T18.12: $f$ chẵn, $\displaystyle\int_{-1}^{1}\frac{f(x)}{2^x+1}dx=2$. Chọn $f=c$. Vì $\dfrac{1}{2^x+1}+\dfrac{1}{2^{-x}+1}=1$ nên tích phân bằng $c$, suy ra $c=2$ và $\displaystyle\int_0^1 f\thinspace dx=2$.
 
-> [!warning] Chỉ dùng để tìm đáp án trắc nghiệm
+> [!WARNING]
+> **Chỉ dùng để tìm đáp án trắc nghiệm**
+>
 > Với câu Đúng/Sai dạng "luôn đúng với mọi…", một ví dụ đúng không chứng minh được gì. Một ví dụ sai thì đủ để bác bỏ.
 
 ### 3. Thử ngược phương án
 Hữu ích với phương trình, tham số, kéo thả. Thử giá trị ở giữa trước để loại nhanh hai phía.
 
 ### 4. Đổi góc nhìn sang phần bù
-Gặp "ít nhất một", "không cạnh nhau" thì đếm phần ngược lại, hoặc xếp nhóm kia trước rồi chèn. Xem [[toan-to-hop-xac-suat]].
+Gặp "ít nhất một", "không cạnh nhau" thì đếm phần ngược lại, hoặc xếp nhóm kia trước rồi chèn. Xem [Tổ hợp, xác suất, thống kê](../toan/toan-to-hop-xac-suat.md).
 
 ### 5. Tìm đại lượng không đổi
 BT.5: 118 viên bi, mỗi lượt lấy 1–5 viên, ai lấy viên cuối thì thắng. Sau mỗi cặp lượt luôn có thể lấy đủ 6 viên. $118=6\cdot19+4$ nên lượt đầu lấy **4** viên.
@@ -59,4 +61,4 @@ Tính giới hạn bằng cách thay số gần điểm cần xét, kiểm tra n
 
 Hỏi lần lượt: (1) Dữ kiện nào chưa dùng tới? (2) Bài dễ hơn cùng kiểu là bài nào? (3) Nếu biết thêm điều gì thì giải được ngay, và điều đó có suy ra được không? Câu hỏi đầu tiên thường hiệu quả nhất, vì đề ít khi cho dữ kiện thừa.
 
-Xem tiếp: [[bay-thuong-gap]], [[phong-cach-ra-de]], [[chien-thuat-phong-thi]].
+Xem tiếp: [Bẫy thường gặp](bay-thuong-gap.md), [Phong cách ra đề TSA](phong-cach-ra-de.md), [Chiến thuật phòng thi](../on-luyen/chien-thuat-phong-thi.md).

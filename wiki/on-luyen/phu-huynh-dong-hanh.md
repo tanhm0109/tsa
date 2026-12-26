@@ -18,7 +18,7 @@ Jo đã đăng ký đợt 1. Các việc xếp theo hạn:
 - [ ] **Trước 5/1:** tìm thêm 3–5 đề Khoa học và vài bài đọc hiểu, đang là khoảng trống lớn nhất
 - [ ] **Từ 2/1 đến 9/1:** xem email và tài khoản `tsa.hust.edu.vn` để lấy địa điểm, phòng, giờ thi
 - [ ] **Trước 14/1:** đi thử đường đến điểm thi, kiểm tra máy tính cầm tay được phép dùng
-- [ ] **Cuối tháng 1:** xem điểm, quyết định đợt 2 theo bảng trong [[lo-trinh]]
+- [ ] **Cuối tháng 1:** xem điểm, quyết định đợt 2 theo bảng trong [Lộ trình ôn thi](lo-trinh.md)
 - [ ] **5–15/2:** đăng ký đợt 2 nếu cần. Ngày mở là 29 Tết
 - [ ] Kiểm tra IELTS của Jo: có phải bản **Academic** không, còn hạn đến mùa xét tuyển hè 2027 không
 - [ ] Khi trường mở cổng 2027: đăng ký xác thực IELTS trên hệ thống của trường, nếu không sẽ không được tính
@@ -27,7 +27,7 @@ Jo đã đăng ký đợt 1. Các việc xếp theo hạn:
 ## Buổi nhìn lại hằng tuần (20 phút)
 
 1. Jo tự kể: tuần này lỗi nào lặp lại nhiều nhất?
-2. Cùng xem [[jo-so-loi]], chọn **một** lỗi để sửa tuần tới.
+2. Cùng xem [Sổ lỗi của Jo](../jo/jo-so-loi.md), chọn **một** lỗi để sửa tuần tới.
 3. Hỏi: "Con cần bố giúp gì?"
 
 Hỏi về cách làm, hạn chế hỏi về điểm. "Con nhận ra dạng này bằng cách nào?" có ích hơn "Sao lại sai câu dễ?".
@@ -53,4 +53,4 @@ Hỏi về cách làm, hạn chế hỏi về điểm. "Con nhận ra dạng nà
 
 Để Jo tự gõ câu hỏi và tự giải thích lời giải của mình. Claude cũng có thể sai, nên khi lời giải của Jo khác với wiki, hãy cho cả hai cùng kiểm tra lại.
 
-Liên quan: [[lo-trinh]], [[jo-ho-so]].
+Liên quan: [Lộ trình ôn thi](lo-trinh.md), [Hồ sơ ôn thi của Jo](../jo/jo-ho-so.md).

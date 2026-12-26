@@ -32,8 +32,8 @@ Báo Nhân Dân đưa tin kỳ thi 2026 chấm theo mô hình IRT **nhiều tham
 
 ## Hai nguồn nói khác nhau
 
-Sách "Bổ trợ tư duy" cho rằng "câu ít người làm được thì điểm cao" là quan niệm sai, và mô hình chỉ có 1 tham số. Đề án của trường nói ngược lại ở ý đầu, báo Nhân Dân nói ngược lại ở ý sau. Wiki theo nguồn chính thức. Chi tiết ở [[mau-thuan-nguon]].
+Sách "Bổ trợ tư duy" cho rằng "câu ít người làm được thì điểm cao" là quan niệm sai, và mô hình chỉ có 1 tham số. Đề án của trường nói ngược lại ở ý đầu, báo Nhân Dân nói ngược lại ở ý sau. Wiki theo nguồn chính thức. Chi tiết ở [Chỗ các nguồn nói khác nhau](../nguon/mau-thuan-nguon.md).
 
 Lời khuyên thực tế của cả hai bên lại trùng nhau: đừng để mất câu dễ.
 
-Xem tiếp: [[chien-thuat-phong-thi]], [[diem-chuan-muc-tieu]].
+Xem tiếp: [Chiến thuật phòng thi](../on-luyen/chien-thuat-phong-thi.md), [Điểm chuẩn 2026 và đặt mục tiêu](diem-chuan-muc-tieu.md).

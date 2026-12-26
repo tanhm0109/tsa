@@ -65,7 +65,7 @@ Quy tắc: không chỉ được câu văn làm chứng thì chưa chọn.
 1. Mỗi ngày một bài báo khoa học 800–1.000 từ. Nguồn hợp phong cách đề: `khoahocphattrien.vn`, `vjst.vn`. Cả hai bài đọc trong đề tổng hợp đều lấy từ đây.
 2. Đọc xong, viết một câu tóm tắt cho mỗi đoạn và một câu cho cả bài.
 3. Nhờ Claude ra 10 câu theo tỷ lệ dạng ở trên, làm trong 15 phút.
-4. Câu sai: ghi loại câu và kiểu bẫy vào [[joe-so-loi]].
+4. Câu sai: ghi loại câu và kiểu bẫy vào [[jo-so-loi]].
 
 > [!warning] Đang thiếu nguồn
 > Trong 35 file chỉ có 2 bài đọc. Cần bổ sung đề Đọc hiểu, ưu tiên Cẩm nang thi TSA của trường.

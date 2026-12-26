@@ -1,6 +1,6 @@
-# Wiki ôn thi TSA cho Joe — quy tắc vận hành
+# Wiki ôn thi TSA cho Jo — quy tắc vận hành
 
-Kho kiến thức giúp Joe ôn thi Đánh giá tư duy (TSA) của Đại học Bách khoa Hà Nội. Claude viết và bảo trì `wiki/`. Bố của Joe chọn tài liệu, đặt câu hỏi, định hướng. Joe đọc, làm bài, và là người học.
+Kho kiến thức giúp Jo ôn thi Đánh giá tư duy (TSA) của Đại học Bách khoa Hà Nội. Claude viết và bảo trì `wiki/`. Bố của Jo chọn tài liệu, đặt câu hỏi, định hướng. Jo đọc, làm bài, và là người học.
 
 ## Ba lớp
 
@@ -8,21 +8,21 @@ Kho kiến thức giúp Joe ôn thi Đánh giá tư duy (TSA) của Đại học
 |---|---|---|
 | Nguồn gốc | `raw/` | Chỉ đọc. Không sửa, đổi tên hay xoá file đã có. Được thêm văn bản chính thức mới vào `raw/official/` |
 | Wiki | `wiki/` | Claude viết và cập nhật toàn bộ |
-| Quy tắc | `CLAUDE.md` | Sửa khi bố của Joe đồng ý thay đổi cách làm |
+| Quy tắc | `CLAUDE.md` | Sửa khi bố của Jo đồng ý thay đổi cách làm |
 
-Bắt đầu phiên nào cũng đọc `wiki/index.md`, 5 mục cuối của `wiki/log.md` và `wiki/joe/joe-ho-so.md`.
+Bắt đầu phiên nào cũng đọc `wiki/index.md`, 5 mục cuối của `wiki/log.md` và `wiki/jo/jo-ho-so.md`.
 
 ## Quy ước viết
 
-- Viết tiếng Việt, câu ngắn, xưng hô trung tính. Người đọc chính là Joe, nên giải thích lý do của từng bước chứ không chỉ nêu kết quả.
+- Viết tiếng Việt, câu ngắn, xưng hô trung tính. Người đọc chính là Jo, nên giải thích lý do của từng bước chứ không chỉ nêu kết quả.
 - Tên file: chữ thường, không dấu, nối bằng gạch ngang, duy nhất trong toàn wiki. Liên kết bằng `[[ten-file]]`. Không dùng dạng `[[a|b]]` trong bảng vì vỡ bảng.
-- Công thức viết bằng LaTeX (`$...$`). Lời giải đặt trong khối gập `> [!success]- Lời giải` để Joe tự làm trước khi mở.
+- Công thức viết bằng LaTeX (`$...$`). Lời giải đặt trong khối gập `> [!success]- Lời giải` để Jo tự làm trước khi mở.
 - Mỗi trang mở đầu bằng frontmatter:
 
 ```yaml
 ---
 title: Tên trang
-type: ky-thi | tu-duy | dang-bai | on-luyen | joe | nguon | dap-an
+type: ky-thi | tu-duy | dang-bai | on-luyen | jo | nguon | dap-an
 updated: YYYY-MM-DD
 sources: [danh sách file raw hoặc URL]
 ---
@@ -60,18 +60,18 @@ Hai nguồn trái nhau thì ghi vào `wiki/nguon/mau-thuan-nguon.md`, không âm
 ### Nạp nguồn mới ("nạp file X")
 1. Đọc nguồn, xem ảnh các trang có công thức hoặc hình.
 2. Nêu cho người dùng 3–5 điểm đáng chú ý.
-3. Cập nhật trang dạng bài liên quan: thêm biến thể mới, ví dụ hay, bẫy mới. Không chép lại cả đề. Đề đầy đủ mà Joe chưa làm thì chưa lấy câu làm ví dụ, để không lộ đề. Câu nào đã dùng thì ghi vào trang đáp án của đề đó.
+3. Cập nhật trang dạng bài liên quan: thêm biến thể mới, ví dụ hay, bẫy mới. Không chép lại cả đề. Đề đầy đủ mà Jo chưa làm thì chưa lấy câu làm ví dụ, để không lộ đề. Câu nào đã dùng thì ghi vào trang đáp án của đề đó.
 4. Cập nhật `nguon-tai-lieu`, `index`, và thống kê trong `toan-ban-do` nếu là đề đầy đủ.
 5. Ghi `log.md`.
 
-### Chấm bài ("Joe vừa làm đề X, đáp án là…")
+### Chấm bài ("Jo vừa làm đề X, đáp án là…")
 1. Chấm theo luật TSA: câu nhiều ý phải đúng hết mới được tính.
-2. Mỗi câu sai gắn một mã nguyên nhân (danh sách trong `joe-so-loi`): thiếu kiến thức, sai hướng, tính nhầm, đọc sót, sa bẫy, hết giờ.
-3. Cập nhật `joe-ket-qua`, `joe-so-loi`, rồi `joe-ho-so` nếu điểm mạnh hoặc yếu thay đổi.
+2. Mỗi câu sai gắn một mã nguyên nhân (danh sách trong `jo-so-loi`): thiếu kiến thức, sai hướng, tính nhầm, đọc sót, sa bẫy, hết giờ.
+3. Cập nhật `jo-ket-qua`, `jo-so-loi`, rồi `jo-ho-so` nếu điểm mạnh hoặc yếu thay đổi.
 4. Đề xuất tối đa 3 việc cho tuần tới.
 
-### Kèm Joe giải bài
-Mặc định gợi ý theo bậc, không đưa ngay lời giải: (1) hỏi Joe thấy dấu hiệu gì, (2) chỉ ra dạng bài, (3) gợi ý bước đầu, (4) lời giải đầy đủ. Đưa lời giải ngay khi được yêu cầu rõ ràng. Kết thúc bằng câu hỏi: "Dấu hiệu nào lần sau giúp con nhận ra dạng này?"
+### Kèm Jo giải bài
+Mặc định gợi ý theo bậc, không đưa ngay lời giải: (1) hỏi Jo thấy dấu hiệu gì, (2) chỉ ra dạng bài, (3) gợi ý bước đầu, (4) lời giải đầy đủ. Đưa lời giải ngay khi được yêu cầu rõ ràng. Kết thúc bằng câu hỏi: "Dấu hiệu nào lần sau giúp con nhận ra dạng này?"
 
 ### Hỏi đáp
 Đọc `index` trước, mở trang liên quan, trả lời kèm liên kết. Câu trả lời có giá trị lâu dài thì đề nghị lưu thành trang wiki.
@@ -89,4 +89,4 @@ Xem nhanh: `grep "^## \[" wiki/log.md | tail -5`
 
 ## Riêng tư
 
-Trang trong `wiki/joe/` là thông tin cá nhân của một học sinh. Không đưa điểm số, tên trường hay thông tin của Joe lên dịch vụ bên ngoài hoặc vào câu tìm kiếm web. Tài liệu trong `raw/TSA/` là của các trung tâm luyện thi, dùng trong gia đình, không phát tán lại.
+Trang trong `wiki/jo/` là thông tin cá nhân của một học sinh. Không đưa điểm số, tên trường hay thông tin của Jo lên dịch vụ bên ngoài hoặc vào câu tìm kiếm web. Tài liệu trong `raw/TSA/` là của các trung tâm luyện thi, dùng trong gia đình, không phát tán lại.

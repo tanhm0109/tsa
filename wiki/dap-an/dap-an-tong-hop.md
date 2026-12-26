@@ -10,14 +10,14 @@ sources:
 
 Đây là đề đầy đủ 100 câu duy nhất trong bộ tài liệu, dùng làm **đề chẩn đoán ngày 27/12** trong [[lo-trinh]]. File gốc không có đáp án. Đáp án dưới đây do Claude giải, không phải của trung tâm ra đề.
 
-> [!warning] Joe làm đủ 150 phút rồi mới mở
+> [!warning] Jo làm đủ 150 phút rồi mới mở
 > Mở trước thì mất đề chẩn đoán duy nhất. Các trang [[khoa-hoc]], [[doc-hieu]], [[bay-thuong-gap]] và một số trang Toán cũng trích 20 câu của đề này kèm đáp án, nên chỉ đọc chúng sau khi làm xong.
 
 ## Cách chấm
 
 1. Câu nhiều ý phải đúng hết mới tính.
 2. Bỏ các câu ghi "nghi lỗi", "bỏ", "chưa chắc" khỏi mẫu số: Toán còn 39 câu, Khoa học còn 37 câu.
-3. Ghi số câu đúng từng phần vào [[joe-ket-qua]], câu sai vào [[joe-so-loi]].
+3. Ghi số câu đúng từng phần vào [[jo-ket-qua]], câu sai vào [[jo-so-loi]].
 4. Số câu đúng **không** quy đổi thẳng ra điểm TSA, vì trường chấm theo IRT. Xem [[cham-diem-irt]].
 
 ## Toán (TH-T)

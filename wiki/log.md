@@ -36,13 +36,13 @@ Chỉ ghi thêm vào cuối, không sửa mục cũ. Danh sách trang ở [[inde
 
 ## [2026-12-26] query — Việc còn chờ
 
-- Bố và Joe điền [[joe-ho-so]]: lớp, đợt thi, ngành mong muốn.
+- Bố và Jo điền [[jo-ho-so]]: lớp, đợt thi, ngành mong muốn.
 - Bổ sung đề Khoa học, bài đọc hiểu, Cẩm nang thi của trường.
-- Joe làm đề chẩn đoán trong tuần 28/12–3/1.
+- Jo làm đề chẩn đoán trong tuần 28/12–3/1.
 
-## [2026-12-26] query — Joe thi đợt 1, nhắm IoT, Cơ điện tử, bán dẫn
+## [2026-12-26] query — Jo thi đợt 1, nhắm IoT, Cơ điện tử, bán dẫn
 
-- Bố cho biết: Joe lớp 12, đã đăng ký đợt 1 năm 2027, nhắm IoT, Cơ điện tử hoặc vật liệu bán dẫn.
+- Bố cho biết: Jo lớp 12, đã đăng ký đợt 1 năm 2027, nhắm IoT, Cơ điện tử hoặc vật liệu bán dẫn.
 - Viết lại [[lo-trinh]] thành kế hoạch 20 ngày (27/12–15/1), thay kế hoạch 12 tuần cho đợt 2.
 - Thêm điểm chuẩn ba ngành và phương án dự phòng vào [[diem-chuan-muc-tieu]]. Đặt mục tiêu 77.
 - Sửa thông tin cũ: danh sách phương thức 2027 không còn xét tuyển tài năng theo hồ sơ năng lực, nên bỏ mục "mốc 60 điểm".
@@ -50,6 +50,11 @@ Chỉ ghi thêm vào cuối, không sửa mục cũ. Danh sách trang ở [[inde
 
 ## [2026-12-26] query — Xác nhận ngành, thời gian ôn, IELTS
 
-- Bố xác nhận: bán dẫn là MS2, không vướng kiểm tra học kỳ, ôn 2 giờ mỗi tối, Joe có IELTS 6.0.
+- Bố xác nhận: bán dẫn là MS2, không vướng kiểm tra học kỳ, ôn 2 giờ mỗi tối, Jo có IELTS 6.0.
 - Thêm mục giá trị của IELTS 6.0 vào [[diem-chuan-muc-tieu]]. Điểm thưởng 2027 giảm mạnh so với 2026, mục tiêu giữ 77.
 - Chỉnh [[lo-trinh]] cho vừa 2 giờ mỗi tối: chuyển hình không gian sang 2/1, bỏ phần phụ ngày 13/1.
+
+## [2026-12-26] lint — Sửa tên thành Jo
+
+- Bố báo gõ nhầm tên con, tên đúng là **Jo**. Sửa trong toàn bộ wiki và `CLAUDE.md`, kể cả các mục nhật ký cũ để liên kết không hỏng.
+- Đổi thư mục và tên trang: `wiki/jo/`, [[jo-ho-so]], [[jo-ket-qua]], [[jo-so-loi]].

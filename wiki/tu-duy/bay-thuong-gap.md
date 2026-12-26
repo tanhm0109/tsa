@@ -61,4 +61,4 @@ T19.40: flycam ở $A(1;2;4)$ bay ngang, tìm hướng để đường bay **g�
 3. Có dấu bằng không? Có giá trị 0 không? Có đầu mút không?
 4. Mọi ý trong câu đã trả lời chưa?
 
-Bẫy nào Joe đã mắc thì ghi vào [[joe-so-loi]]. Xem thêm [[phong-cach-ra-de]], [[tu-duy-giai]].
+Bẫy nào Jo đã mắc thì ghi vào [[jo-so-loi]]. Xem thêm [[phong-cach-ra-de]], [[tu-duy-giai]].

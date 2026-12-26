@@ -1,6 +1,6 @@
 ---
 title: Kết quả các lần làm đề
-type: joe
+type: jo
 updated: 2026-12-26
 sources: []
 ---

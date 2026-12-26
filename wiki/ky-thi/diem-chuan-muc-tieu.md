@@ -21,7 +21,7 @@ Năm 2026, điểm chuẩn TSA vào Bách khoa trải từ khoảng 45 đến 82
 > [!warning] Cần đối chiếu
 > Các bảng dưới lấy từ trang tổng hợp, không phải trang của trường. Trước khi quyết định nguyện vọng, đối chiếu tại `ts.hust.edu.vn`.
 
-## Ba ngành Joe nhắm
+## Ba ngành Jo nhắm
 
 | Chương trình | Mã | TSA 2026 | THPT 2026 | Chỉ tiêu dự kiến 2027 |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Năm 2026, điểm chuẩn TSA vào Bách khoa trải từ khoảng 45 đến 82
 
 Điểm TSA của ba ngành này khớp nhau ở hai trang tổng hợp (Điện Thoại Vui và Tuyển sinh 247). Báo Nhân Dân xác nhận điểm THPT của ME1 và MS2.
 
-**Mục tiêu của Joe: 77 điểm.** Cách tính: điểm chuẩn cao nhất trong ba ngành (73,59) cộng 3 điểm dự phòng, làm tròn lên. Khoảng dự phòng là nhận định của Claude.
+**Mục tiêu của Jo: 77 điểm.** Cách tính: điểm chuẩn cao nhất trong ba ngành (73,59) cộng 3 điểm dự phòng, làm tròn lên. Khoảng dự phòng là nhận định của Claude.
 
 Đây là mục tiêu cao: điểm trung bình toàn kỳ 2026 là 54,96, và mức 76,50 TSA năm đó tương đương 28,98 điểm thi tốt nghiệp. Mốc cần đạt trước là **72–74**, tức ngang điểm chuẩn.
 
@@ -48,16 +48,16 @@ Năm 2026, điểm chuẩn TSA vào Bách khoa trải từ khoảng 45 đến 82
 | Kỹ thuật Vật liệu | MS1 | 63,06 | Bán dẫn |
 | Khoa học và Kỹ thuật Vật liệu (tiên tiến) | MS-E3 | 59,47 | Bán dẫn |
 
-Ba ngành Joe nhắm có điểm chuẩn chỉ chênh nhau 1,6 điểm, nên đạt một ngành là gần đạt cả ba. Riêng Cơ điện tử có ba chương trình khác cùng tên ngành với điểm chuẩn thấp hơn, từ 64,52 đến 68,24.
+Ba ngành Jo nhắm có điểm chuẩn chỉ chênh nhau 1,6 điểm, nên đạt một ngành là gần đạt cả ba. Riêng Cơ điện tử có ba chương trình khác cùng tên ngành với điểm chuẩn thấp hơn, từ 64,52 đến 68,24.
 
 ### Điều cần biết về từng hướng
 
 - **Bán dẫn:** theo Hocmai, phương án 2027 có chương trình tài năng "Kỹ thuật Điện tử Nano và linh kiện bán dẫn" (MS2-CTTN, 60 chỉ tiêu). Báo Giáo dục Việt Nam cho biết các chương trình tài năng xét tuyển **sau khi đã trúng tuyển và nhập học**. Vì vậy đường vào gần nhất là đỗ MS2 trước.
 - **Cơ điện tử:** Hocmai cũng nêu chương trình tài năng ME1-CTTN, 60 chỉ tiêu.
 - **IoT:** năm 2026 mã ET-E9 là chương trình tăng cường **tiếng Nhật**. Danh mục 2027 do Hocmai đăng ghi là "CT tiên tiến". Cần xem văn bản của trường để biết ngôn ngữ học và điều kiện ngoại ngữ.
-- **Chương trình tiên tiến** (ME-E1, ET-E4, MS-E3) năm 2026 đòi một trong ba: VSTEP B1, IELTS 5.0, hoặc điểm thi tốt nghiệp môn tiếng Anh từ 6,5. **Joe có IELTS 6.0 nên đủ điều kiện này.**
+- **Chương trình tiên tiến** (ME-E1, ET-E4, MS-E3) năm 2026 đòi một trong ba: VSTEP B1, IELTS 5.0, hoặc điểm thi tốt nghiệp môn tiếng Anh từ 6,5. **Jo có IELTS 6.0 nên đủ điều kiện này.**
 
-### IELTS 6.0 của Joe có giá trị gì
+### IELTS 6.0 của Jo có giá trị gì
 
 | Dùng để | Năm 2026 | Dự kiến 2027 |
 |---|---|---|
@@ -67,7 +67,7 @@ Ba ngành Joe nhắm có điểm chuẩn chỉ chênh nhau 1,6 điểm, nên đ�
 
 - Cột 2026 lấy từ bảng quy đổi trong văn bản của trường. Cột 2027 lấy từ Hocmai. Báo Đại Đoàn Kết (9/12/2026) xác nhận mức thưởng tối đa của Bách khoa là 0,5 điểm trên thang 30. Phép đổi sang thang 100 là của Claude.
 - **Đừng trông vào điểm thưởng.** Nó chỉ đáng khoảng 1 điểm TSA, nên mục tiêu làm bài vẫn là 77.
-- Năm 2026 cả ba ngành đều nhận tổ hợp A01 (Toán, Lý, Anh). Đây là đường thứ hai tốt cho Joe nếu xét bằng điểm thi tốt nghiệp.
+- Năm 2026 cả ba ngành đều nhận tổ hợp A01 (Toán, Lý, Anh). Đây là đường thứ hai tốt cho Jo nếu xét bằng điểm thi tốt nghiệp.
 - Bảng của trường ghi **IELTS Academic**, và chứng chỉ phải được **đăng ký xác thực trên hệ thống của trường** mới được tính.
 - Điểm chuẩn 2026 hình thành khi thí sinh được thưởng tới 5 điểm. Năm 2027 mức thưởng giảm nên điểm chuẩn có thể nhích xuống. Đây là nhận định của Claude, không nên dựa vào để hạ mục tiêu.
 
@@ -106,14 +106,14 @@ Trang nguồn ghi điểm THPT của Cơ điện tử (tiên tiến) là 28,83 �
 
 Theo báo Giáo dục Việt Nam và An ninh Thủ đô (1/12/2026), dự kiến 9.500 chỉ tiêu:
 
-- Xét bằng **TSA của năm 2026 hoặc 2027**, điểm thi tốt nghiệp THPT, hoặc SAT, và có tuyển thẳng. Điểm đợt 1 của Joe dùng được.
-- Danh sách phương thức **không còn** xét tuyển tài năng theo hồ sơ năng lực như năm 2026. Vì vậy điểm TSA hoặc điểm tốt nghiệp là hai đường chính của Joe.
+- Xét bằng **TSA của năm 2026 hoặc 2027**, điểm thi tốt nghiệp THPT, hoặc SAT, và có tuyển thẳng. Điểm đợt 1 của Jo dùng được.
+- Danh sách phương thức **không còn** xét tuyển tài năng theo hồ sơ năng lực như năm 2026. Vì vậy điểm TSA hoặc điểm tốt nghiệp là hai đường chính của Jo.
 - Điểm thưởng chứng chỉ ngoại ngữ giảm mạnh: từ tối đa 5 điểm thang 100 (2026) xuống tối đa 0,5 điểm thang 30.
 
 Đây là phương án dự kiến qua báo chí. Wiki chưa có văn bản gốc của trường.
 
 ## Theo dõi mục tiêu
 
-Ghi kết quả từng đề vào [[joe-ket-qua]]. Số câu đúng không quy thẳng ra điểm TSA, nên chỉ điểm thi thật hoặc thi thử trên hệ thống của trường mới so được với mốc 77.
+Ghi kết quả từng đề vào [[jo-ket-qua]]. Số câu đúng không quy thẳng ra điểm TSA, nên chỉ điểm thi thật hoặc thi thử trên hệ thống của trường mới so được với mốc 77.
 
-Xem tiếp: [[ky-thi-tsa]], [[lo-trinh]], [[joe-ho-so]].
+Xem tiếp: [[ky-thi-tsa]], [[lo-trinh]], [[jo-ho-so]].

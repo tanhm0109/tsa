@@ -51,7 +51,7 @@ Mức đọc: **đủ** là đã đọc và xem ảnh toàn bộ, **một phần
 
 ## Bài tự luyện (BTRL, không có lời giải)
 
-Chưa đọc. Khi Joe làm file nào thì nạp file đó.
+Chưa đọc. Khi Jo làm file nào thì nạp file đó.
 
 - Bài tập rèn luyện chuyên đề 1 - hệ thức lượng giác.pdf
 - BTRL 2.pdf
@@ -79,7 +79,7 @@ Xếp theo mức cần thiết.
 | 1 | 3–5 đề Khoa học trước 5/1, thêm sau | Phần này chiếm 40 câu, bộ tài liệu mới có 1 đề |
 | 1 | 5–10 bài đọc hiểu | Mới có 2 bài đọc |
 | 1 | 1 đề đầy đủ 100 câu, **trước 5/1** | Ngày 9/1 trong [[lo-trinh]] cần |
-| 2 | 3–5 đề đầy đủ nữa | Nếu Joe thi tiếp đợt 2 |
+| 2 | 3–5 đề đầy đủ nữa | Nếu Jo thi tiếp đợt 2 |
 | 2 | Đáp án gốc của 4 đề Bedu và đề tổng hợp | Để đối chiếu với đáp án Claude giải |
 | 3 | Bài tập thống kê ghép nhóm, xác suất có điều kiện | Bốn đề Bedu gần như không có |
 | 3 | Đáp án sách Bổ trợ tư duy | Sách không kèm đáp án |

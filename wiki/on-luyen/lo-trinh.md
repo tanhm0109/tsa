@@ -9,16 +9,16 @@ sources:
 
 # Lộ trình ôn thi
 
-Joe thi **đợt 1, ngày 16–17/1/2027**. Từ Chủ nhật 27/12 đến thứ Sáu 15/1 có đúng 20 ngày. Mục tiêu 77 điểm, cách tính ở [[diem-chuan-muc-tieu]].
+Jo thi **đợt 1, ngày 16–17/1/2027**. Từ Chủ nhật 27/12 đến thứ Sáu 15/1 có đúng 20 ngày. Mục tiêu 77 điểm, cách tính ở [[diem-chuan-muc-tieu]].
 
 Ba tuần không đủ để học lại mọi thứ. Kế hoạch này ưu tiên: làm chắc câu dễ và trung bình, vá 3–4 mảng yếu nhất, và quen với nhịp 90 giây một câu.
 
 > [!warning] Làm đề chẩn đoán trước khi đọc các trang khác
-> Các trang wiki lấy ví dụ từ chính các đề này: 20 câu của đề tổng hợp, 67 câu của T17–T20. Trước đề chẩn đoán, Joe chỉ nên đọc [[ky-thi-tsa]] và [[chien-thuat-phong-thi]]. Với T17–T20, tính riêng các câu chưa gặp. Danh sách ở [[dap-an-bedu]].
+> Các trang wiki lấy ví dụ từ chính các đề này: 20 câu của đề tổng hợp, 67 câu của T17–T20. Trước đề chẩn đoán, Jo chỉ nên đọc [[ky-thi-tsa]] và [[chien-thuat-phong-thi]]. Với T17–T20, tính riêng các câu chưa gặp. Danh sách ở [[dap-an-bedu]].
 
 ## Kế hoạch 20 ngày
 
-Joe ôn 2 giờ mỗi tối và không vướng kiểm tra học kỳ. Ngày nghỉ tính 4–5 giờ, phần này Claude giả định. Nếu bận đột xuất thì giữ các ngày in đậm, bỏ bớt ngày khác.
+Jo ôn 2 giờ mỗi tối và không vướng kiểm tra học kỳ. Ngày nghỉ tính 4–5 giờ, phần này Claude giả định. Nếu bận đột xuất thì giữ các ngày in đậm, bỏ bớt ngày khác.
 
 **Chia 2 giờ buổi tối:** 15 phút làm lại câu sai cũ, 75 phút việc chính, 30 phút phần phụ. Hết giờ thì dừng, không kéo sang đêm.
 
@@ -27,7 +27,7 @@ Joe ôn 2 giờ mỗi tối và không vướng kiểm tra học kỳ. Ngày ngh
 | Ngày | Việc chính | Phần phụ |
 |---|---|---|
 | **CN 27/12** | **Đề tổng hợp 100 câu, liền 150 phút**, bấm giờ từng phần 60–30–60 | Chấm bằng [[dap-an-tong-hop]], chưa chữa vội |
-| **T2 28/12** | **Chữa phần Toán**, ghi [[joe-so-loi]] | Đọc [[tu-duy-giai]] |
+| **T2 28/12** | **Chữa phần Toán**, ghi [[jo-so-loi]] | Đọc [[tu-duy-giai]] |
 | **T3 29/12** | **Chữa Đọc hiểu và Khoa học** | Đọc [[doc-hieu]], [[khoa-hoc]] |
 | T4 30/12 | [[toan-ham-so]] | 1 cụm Khoa học (Lý) |
 | T5 31/12 | [[toan-tich-phan]], làm nhẹ | Nghỉ giao thừa |
@@ -54,11 +54,11 @@ Joe ôn 2 giờ mỗi tối và không vướng kiểm tra học kỳ. Ngày ngh
 | T2 11/1 | T19 trong 60 phút | 1 cụm Khoa học |
 | T3 12/1 | Chữa T19, ôn [[toan-day-so-gioi-han]], [[toan-luong-giac]] | 1 bài đọc |
 | T4 13/1 | T20 trong 60 phút, chữa ngay | |
-| T5 14/1 | Đọc lại [[joe-so-loi]], [[bay-thuong-gap]], công thức | Không làm đề mới |
+| T5 14/1 | Đọc lại [[jo-so-loi]], [[bay-thuong-gap]], công thức | Không làm đề mới |
 | **T6 15/1** | **Nghỉ.** Chuẩn bị căn cước, bút, máy tính cầm tay | Ngủ sớm |
 | **16–17/1** | **Thi**, theo giờ ghi trong giấy báo | |
 
-Sau khi chấm đề 27/12, thứ tự các mảng ở chặng 1 và 2 sẽ đổi theo kết quả thật. Mảng nào Joe đã chắc thì bỏ, dành buổi đó cho mảng yếu.
+Sau khi chấm đề 27/12, thứ tự các mảng ở chặng 1 và 2 sẽ đổi theo kết quả thật. Mảng nào Jo đã chắc thì bỏ, dành buổi đó cho mảng yếu.
 
 > [!note] Đề đầy đủ ngày 9/1 chưa có
 > Bộ tài liệu chỉ có một đề 100 câu. Cần tìm trước ngày 5/1, ưu tiên bài thi thử trên hệ thống của trường. Xem [[nguon-tai-lieu]].
@@ -72,7 +72,7 @@ Sau khi chấm đề 27/12, thứ tự các mảng ở chặng 1 và 2 sẽ đ�
 
 ## Sau đợt 1: có thi tiếp đợt 2 không
 
-Năm 2026 kết quả có sau khoảng 10 ngày. Nếu năm nay tương tự thì Joe biết điểm vào khoảng cuối tháng 1, kịp trước khi mở đăng ký đợt 2 (**5–15/2/2027**, mở đúng 29 Tết).
+Năm 2026 kết quả có sau khoảng 10 ngày. Nếu năm nay tương tự thì Jo biết điểm vào khoảng cuối tháng 1, kịp trước khi mở đăng ký đợt 2 (**5–15/2/2027**, mở đúng 29 Tết).
 
 | Kết quả đợt 1 | Gợi ý |
 |---|---|
@@ -97,6 +97,6 @@ T17–T20 lúc đó đã làm rồi, nên cần đề mới.
 
 ## Song song với thi tốt nghiệp THPT
 
-Joe vẫn cần tốt nghiệp THPT thì mới dùng được điểm TSA. Toán, Lý, Hoá, Sinh dùng chung nền kiến thức cho cả hai kỳ thi. Phần riêng của TSA là tốc độ, số học – suy luận và đọc ngữ liệu.
+Jo vẫn cần tốt nghiệp THPT thì mới dùng được điểm TSA. Toán, Lý, Hoá, Sinh dùng chung nền kiến thức cho cả hai kỳ thi. Phần riêng của TSA là tốc độ, số học – suy luận và đọc ngữ liệu.
 
-Liên quan: [[ky-thi-tsa]], [[toan-ban-do]], [[joe-ho-so]], [[phu-huynh-dong-hanh]].
+Liên quan: [[ky-thi-tsa]], [[toan-ban-do]], [[jo-ho-so]], [[phu-huynh-dong-hanh]].

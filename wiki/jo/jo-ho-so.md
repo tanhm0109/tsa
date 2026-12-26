@@ -1,13 +1,13 @@
 ---
-title: Hồ sơ ôn thi của Joe
-type: joe
+title: Hồ sơ ôn thi của Jo
+type: jo
 updated: 2026-12-26
 sources: []
 ---
 
-# Hồ sơ ôn thi của Joe
+# Hồ sơ ôn thi của Jo
 
-Joe học lớp 12, thi TSA đợt 1 (16–17/1/2027), nhắm ba ngành có điểm chuẩn TSA 2026 từ 72 đến 74.
+Jo học lớp 12, thi TSA đợt 1 (16–17/1/2027), nhắm ba ngành có điểm chuẩn TSA 2026 từ 72 đến 74.
 
 > [!note] Riêng tư
 > Không đưa trang này lên dịch vụ bên ngoài. Nếu đẩy kho này lên GitHub thì phải để chế độ riêng tư.
@@ -28,13 +28,13 @@ Joe học lớp 12, thi TSA đợt 1 (16–17/1/2027), nhắm ba ngành có đi�
 
 ## Ngành và mã tương ứng
 
-| Joe nói | Chương trình ở Bách khoa | Mã |
+| Jo nói | Chương trình ở Bách khoa | Mã |
 |---|---|---|
 | IoT | Hệ thống nhúng thông minh và IoT | ET-E9 |
 | Cơ điện tử | Kỹ thuật Cơ điện tử | ME1 |
 | Vật liệu bán dẫn | Kỹ thuật Vi điện tử và Công nghệ nano | MS2 |
 
-Trường không có chương trình mang đúng tên "vật liệu bán dẫn". MS2 là chương trình gần nhất, thuộc Trường Vật liệu. Bố đã xác nhận đây là ngành Joe nhắm.
+Trường không có chương trình mang đúng tên "vật liệu bán dẫn". MS2 là chương trình gần nhất, thuộc Trường Vật liệu. Bố đã xác nhận đây là ngành Jo nhắm.
 
 ## Điểm mạnh
 
@@ -44,8 +44,8 @@ Trường không có chương trình mang đúng tên "vật liệu bán dẫn".
 
 *Ghi sau đề chẩn đoán 27/12, kèm mã câu làm bằng chứng.*
 
-## Cách học hợp với Joe
+## Cách học hợp với Jo
 
-*Joe tự ghi: học lúc nào vào nhất, thích xem ví dụ trước hay lý thuyết trước.*
+*Jo tự ghi: học lúc nào vào nhất, thích xem ví dụ trước hay lý thuyết trước.*
 
-Liên quan: [[joe-ket-qua]], [[joe-so-loi]], [[phu-huynh-dong-hanh]].
+Liên quan: [[jo-ket-qua]], [[jo-so-loi]], [[phu-huynh-dong-hanh]].

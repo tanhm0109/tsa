@@ -1,11 +1,11 @@
 ---
-title: Sổ lỗi của Joe
-type: joe
+title: Sổ lỗi của Jo
+type: jo
 updated: 2026-12-26
 sources: []
 ---
 
-# Sổ lỗi của Joe
+# Sổ lỗi của Jo
 
 Mỗi câu sai ghi một dòng, kèm **một** nguyên nhân chính. Mục đích là tìm ra lỗi lặp lại, không phải đếm số câu sai.
 
@@ -31,4 +31,4 @@ Làm lại đúng cả ba lần thì gạch dòng đó. Sai lần nào thì tín
 
 *Mỗi tuần chọn một lỗi, chốt ở buổi nhìn lại cuối tuần.*
 
-Liên quan: [[joe-ket-qua]], [[joe-ho-so]], [[lo-trinh]].
+Liên quan: [[jo-ket-qua]], [[jo-ho-so]], [[lo-trinh]].

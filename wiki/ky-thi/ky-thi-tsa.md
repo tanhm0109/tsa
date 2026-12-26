@@ -47,7 +47,7 @@ Trang Hocmai và trang bìa của đề tổng hợp (HSA Education) đều nêu
 
 | Đợt | Đăng ký | Thi | Ghi chú |
 |---|---|---|---|
-| 1 | 5–15/12/2026 | 16–17/01/2027 | **Joe đã đăng ký đợt này** |
+| 1 | 5–15/12/2026 | 16–17/01/2027 | **Jo đã đăng ký đợt này** |
 | 2 | 5–15/02/2027 | 20–21/03/2027 | Mở đúng dịp Tết: mùng 1 là 6/2/2027 |
 | 3 | 5–15/04/2027 | 22–23/05/2027 | Sát kỳ thi tốt nghiệp THPT |
 
@@ -64,7 +64,7 @@ Trang Hocmai và trang bìa của đề tổng hợp (HSA Education) đều nêu
 - Mất điện hoặc hỏng máy: bài đã làm được lưu tự động, báo ngay cho cán bộ coi thi.
 - Không tổ chức phúc khảo.
 
-Phần này theo quy chế 2023 và lưu ý đợt 3 năm 2026. Cần đọc lại thông báo của đúng đợt Joe thi.
+Phần này theo quy chế 2023 và lưu ý đợt 3 năm 2026. Cần đọc lại thông báo của đúng đợt Jo thi.
 
 ## Chưa xác minh được
 

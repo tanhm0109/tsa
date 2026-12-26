@@ -13,7 +13,7 @@ sources:
 
 Bốn đề không có đáp án kèm theo. Đáp án ở đây do Claude giải từ ảnh trang đề, **không phải đáp án của Bedu**.
 
-> [!warning] Joe làm xong cả đề rồi mới mở
+> [!warning] Jo làm xong cả đề rồi mới mở
 > Mỗi đề nằm trong một khối gập riêng.
 
 ## Cách đọc
@@ -139,7 +139,7 @@ Bỏ hai câu này khỏi mẫu số khi chấm.
 
 ## Câu đã dùng làm ví dụ trong wiki
 
-Joe có thể đã thấy lời giải các câu này khi đọc trang dạng bài. Muốn đo năng lực thật thì tính riêng số câu đúng trong nhóm **chưa gặp**.
+Jo có thể đã thấy lời giải các câu này khi đọc trang dạng bài. Muốn đo năng lực thật thì tính riêng số câu đúng trong nhóm **chưa gặp**.
 
 | Đề | Câu đã dùng làm ví dụ | Số câu chưa gặp |
 |---|---|---|
@@ -160,6 +160,6 @@ T17 và T18 hợp để luyện. T19 và T20 đo năng lực tốt hơn.
 - **Các câu còn lại** giải tay hai lượt từ ảnh đề, hai lượt khớp nhau.
 - Chưa đối chiếu với đáp án gốc của Bedu vì bộ tài liệu không có.
 
-Joe ra kết quả khác thì đừng vội coi là sai. Nói với Claude "kiểm lại câu T18.15" để giải lại từ đầu.
+Jo ra kết quả khác thì đừng vội coi là sai. Nói với Claude "kiểm lại câu T18.15" để giải lại từ đầu.
 
-Liên quan: [[dap-an-tong-hop]], [[joe-ket-qua]], [[joe-so-loi]].
+Liên quan: [[dap-an-tong-hop]], [[jo-ket-qua]], [[jo-so-loi]].

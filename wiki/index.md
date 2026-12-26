@@ -5,22 +5,22 @@ updated: 2026-12-26
 sources: []
 ---
 
-# Wiki ôn thi TSA của Joe
+# Wiki ôn thi TSA của Jo
 
 Mục lục của toàn bộ wiki. Mỗi dòng là một trang và lý do để mở nó.
 
-> [!tip] Joe bắt đầu từ đây
+> [!tip] Jo bắt đầu từ đây
 > 1. Đọc [[ky-thi-tsa]] để biết luật chơi (5 phút).
 > 2. Đọc [[chien-thuat-phong-thi]] để biết cách chia thời gian.
 > 3. Làm ngay đề tổng hợp, bấm giờ đủ 150 phút. **Chưa đọc trang nào khác**, vì các trang có trích câu của đề này kèm đáp án.
-> 4. Chấm bằng [[dap-an-tong-hop]], ghi [[joe-so-loi]].
+> 4. Chấm bằng [[dap-an-tong-hop]], ghi [[jo-so-loi]].
 > 5. Đọc [[tu-duy-giai]], [[bay-thuong-gap]], rồi theo [[lo-trinh]].
 
 ## Kỳ thi
 
 - [[ky-thi-tsa]]: cấu trúc, năm dạng câu hỏi, lịch 2027, quy định phòng thi
 - [[cham-diem-irt]]: vì sao số câu đúng không quy thẳng ra điểm
-- [[diem-chuan-muc-tieu]]: điểm chuẩn ba ngành Joe nhắm, mục tiêu 77, tuyển sinh 2027 có gì khác
+- [[diem-chuan-muc-tieu]]: điểm chuẩn ba ngành Jo nhắm, mục tiêu 77, tuyển sinh 2027 có gì khác
 
 ## Tư duy và phong cách ra đề
 
@@ -51,13 +51,13 @@ Mục lục của toàn bộ wiki. Mỗi dòng là một trang và lý do để 
 
 - [[lo-trinh]]: kế hoạch 20 ngày cho đợt 1, và cách quyết định có thi đợt 2 không
 - [[chien-thuat-phong-thi]]: chia thời gian, khi nào bỏ qua, khi nào đoán
-- [[phu-huynh-dong-hanh]]: việc của bố, cách dùng Claude cùng Joe
+- [[phu-huynh-dong-hanh]]: việc của bố, cách dùng Claude cùng Jo
 
-## Joe
+## Jo
 
-- [[joe-ho-so]]: lớp, mục tiêu, điểm mạnh, điểm yếu
-- [[joe-ket-qua]]: kết quả từng đề
-- [[joe-so-loi]]: sổ lỗi và lịch làm lại
+- [[jo-ho-so]]: lớp, mục tiêu, điểm mạnh, điểm yếu
+- [[jo-ket-qua]]: kết quả từng đề
+- [[jo-so-loi]]: sổ lỗi và lịch làm lại
 
 ## Đáp án (mở sau khi làm xong)
 
